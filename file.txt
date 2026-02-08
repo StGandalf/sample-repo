@@ -1,0 +1,1 @@
+Only this shall now be the content of text file
